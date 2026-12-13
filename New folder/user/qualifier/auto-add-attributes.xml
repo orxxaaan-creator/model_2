@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+<comment>Path: /user/qualifier/auto-add-attributes.xml</comment>
+<entry key="AUTO_ADD_ATTRIBUTE_IDS">55</entry>
+<entry key="ATTRIBUTE_FOR_NAME">55</entry>
+</properties>

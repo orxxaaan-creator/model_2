@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+<comment>Ramus file metadata</comment>
+<entry key="Plugin_19">Attribute.IDEF0.AnyToAny</entry>
+<entry key="FileOpenMinimumVersion">2.0</entry>
+<entry key="Plugin_18">Attribute.IDEF0.Color</entry>
+<entry key="CurrentTimeMillis">1797179002134</entry>
+<entry key="Plugin_17">Attribute.IDEF0.VisualData</entry>
+<entry key="ApplicationName">Ramus</entry>
+<entry key="Plugin_16">Attribute.IDEF0.Type</entry>
+<entry key="Plugin_15">Attribute.IDEF0.OunerId</entry>
+<entry key="Plugin_14">Attribute.IDEF0.Font</entry>
+<entry key="Plugin_13">Attribute.IDEF0.Status</entry>
+<entry key="Plugin_12">Attribute.IDEF0.FRectangle</entry>
+<entry key="Plugin_11">Eval</entry>
+<entry key="Plugin_10">Autochange</entry>
+<entry key="Plugin_27">Chart</entry>
+<entry key="Plugin_9">Attribute.Core.ElementList</entry>
+<entry key="Plugin_26">IDEF0</entry>
+<entry key="Plugin_8">Attribute.Core.OtherElement</entry>
+<entry key="Plugin_25">Attribute.IDEF0.SectorProperties</entry>
+<entry key="Plugin_7">Attribute.Core.Date</entry>
+<entry key="Plugin_24">Attribute.IDEF0.SectorPoint</entry>
+<entry key="Plugin_6">Attribute.Core.Long</entry>
+<entry key="Plugin_23">Attribute.IDEF0.DecompositionType</entry>
+<entry key="Plugin_5">Attribute.Core.Double</entry>
+<entry key="Plugin_22">Attribute.IDEF0.ProjectPreferences</entry>
+<entry key="Plugin_4">Attribute.Core.Text</entry>
+<entry key="Plugin_21">Attribute.IDEF0.SectorBorder</entry>
+<entry key="Plugin_3">Attribute.Eval.Function</entry>
+<entry key="Plugin_20">Attribute.IDEF0.Sector</entry>
+<entry key="Plugin_2">Attribute.Core.Icon</entry>
+<entry key="Plugin_1">Core</entry>
+<entry key="Plugin_0">Attribute.Core.Hierarchical</entry>
+<entry key="PluginCount">28</entry>
+<entry key="ApplicationVersion">2.0.2</entry>
+<entry key="CurrentDateTime">Sun Dec 13 20:23:22 AZT 2026</entry>
+</properties>

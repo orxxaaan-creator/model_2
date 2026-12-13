@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+<comment>Path: /user/gui/table/view/com.ramussoft.gui.qualifier.QualifierView.2.xml</comment>
+<entry key="expandedRows">[]</entry>
+<entry key="com.ramussoft.gui.qualifier.table.RowTreeTableComponentX0X0_0_col_0_width">75</entry>
+<entry key="attributesOrder">[8]</entry>
+<entry key="hierarchyCount">0</entry>
+<entry key="selRect.height">0</entry>
+<entry key="showFindPanel">0</entry>
+<entry key="selectedRows">[]</entry>
+<entry key="com.ramussoft.gui.qualifier.table.RowTreeTableComponentX0X0_0_col_0_index">0</entry>
+<entry key="selRect.y">0</entry>
+<entry key="selRect.x">0</entry>
+<entry key="hideAttributes">[]</entry>
+<entry key="selRect.width">0</entry>
+<entry key="com.ramussoft.gui.qualifier.table.RowTreeTableComponentX0X0_0_col_count">1</entry>
+<entry key="activeHierarchy">-1</entry>
+</properties>
